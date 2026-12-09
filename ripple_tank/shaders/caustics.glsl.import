@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://b3bg2up7drici"
+path="res://.godot/imported/caustics.glsl-f5645f0ab762318a4c29d7b22bbc6229.res"
+
+[deps]
+
+source_file="res://shaders/caustics.glsl"
+dest_files=["res://.godot/imported/caustics.glsl-f5645f0ab762318a4c29d7b22bbc6229.res"]
+
+[params]
+
